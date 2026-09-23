@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bnm123.cn/sitemap.xml
